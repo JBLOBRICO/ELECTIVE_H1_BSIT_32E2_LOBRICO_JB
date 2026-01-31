@@ -1,0 +1,6 @@
+@PRELIM_H1_HostAddress = http://localhost:5212
+
+GET {{PRELIM_H1_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
